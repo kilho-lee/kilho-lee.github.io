@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kilho Lee, Ph.D. | Emerging Memory & Advanced Semiconductor Devices</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;color:#10243c;font:16px/1.55 Arial,Helvetica,sans-serif;--blue:#1556bc;--line:#d5dfe8;--muted:#465c73}a,button{color:inherit;text-decoration:none}button{cursor:pointer;background:none;border:0;padding:0;font:inherit}a:hover,button:hover{color:var(--blue)}.wrap{width:min(86%,1240px);margin:auto}header{position:sticky;top:0;z-index:5;background:#fffffffa;border-bottom:1px solid var(--line)}header .wrap,nav,.brand,.actions,.switch,footer .wrap,.title{display:flex;align-items:center}header .wrap,footer .wrap,.title{justify-content:space-between}header .wrap{height:80px}.brand{font-weight:650;letter-spacing:-.8px;font-size:22px;gap:11px}.brand svg{width:35px}nav{gap:clamp(24px,3vw,50px);font-size:15px}nav a:last-child{padding:8px 20px;border:1px solid #9caebf;border-radius:6px}#menu{display:none}
+.hero{background:radial-gradient(ellipse at 76% 60%,#e3edf9 0,transparent 44%),linear-gradient(110deg,#fff 29%,#f3f7fc);overflow:hidden}.hero .wrap{display:grid;grid-template-columns:47% 53%;align-items:center;min-height:clamp(560px,45vw,680px);padding:42px 0 46px}.eyebrow,.meta,.kind{font:600 13px/1.55 Arial;letter-spacing:1.75px;text-transform:uppercase;color:var(--blue)}.eyebrow{display:flex;align-items:center;gap:13px}.eyebrow:before{content:"";width:31px;height:2px;background:currentColor}h1,h2,h3,p,figure{margin:0}h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.06}h1{font-size:clamp(72px,7.6vw,114px);letter-spacing:-.063em;margin:24px 0 15px;white-space:nowrap}h1 small{font-size:.39em;letter-spacing:-.045em;color:#465d78}h2{font-size:clamp(40px,4vw,62px);letter-spacing:-.048em}h3{font-size:30px;letter-spacing:-.035em}.role{font-size:clamp(20px,1.77vw,27px);line-height:1.32;letter-spacing:-.7px;max-width:510px}p{color:var(--muted)}.bio{font-size:clamp(17px,1.28vw,20px);max-width:485px;line-height:1.65;margin:23px 0 32px}.actions{gap:28px;font-size:15px;font-weight:600}.primary{background:#123b73;color:white;padding:14px 23px;border-radius:6px}.primary:hover{background:var(--blue);color:white}.textlink{border-bottom:1px solid #95a6b9;padding:4px 0}
+figure{position:relative;isolation:isolate}figure:before{content:"";position:absolute;inset:-7% -18%;z-index:-1;background:radial-gradient(#91acce88 .8px,transparent 1px) 0 0/19px 19px;mask-image:radial-gradient(ellipse,#000 12%,transparent 72%)}#mtj{width:108%;margin-left:-2%;display:block}figcaption{text-align:center;font-size:14px}.switch{justify-content:center;gap:12px}.toggle{background:#fff;border:1px solid #c7d5e5;padding:3px;border-radius:25px;display:flex}.toggle button{padding:6px 15px;font-weight:600;border-radius:25px}.toggle [aria-pressed=true]{background:#153d72;color:white}#result{font-weight:500;color:#324f71;min-width:124px;text-align:left}.caption{margin-bottom:10px;color:#536980}
+.stats{border-block:1px solid var(--line)}.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding:35px 0}.stat{display:grid;text-align:center;gap:6px;font-size:15px;color:var(--muted)}.stat+.stat{border-left:1px solid var(--line)}.stat b{font:normal 43px/1.1 Georgia;letter-spacing:-2px;color:#143c71}section:not(.hero){padding:94px 0}.title{margin-bottom:40px;gap:24px;flex-wrap:wrap}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.grid svg{width:100%;background:linear-gradient(140deg,#f5f9ff,#e5edf7);border-radius:7px;display:block;margin-bottom:24px}.grid p{margin:15px 0 19px}.grid a{font-size:15px;color:var(--blue)}#work{background:#f5f8fc}.row{display:grid;grid-template-columns:18% 1fr 19%;align-items:baseline;gap:12px;border-top:1px solid #c9d6e3;padding:25px 0}.row:last-child{border-bottom:1px solid #c9d6e3}.row strong{font-weight:500;font-size:20px;letter-spacing:-.4px;line-height:1.4}.row span:last-child{text-align:right;color:var(--muted);font-size:15px}.meta{letter-spacing:.8px}.career{display:grid;grid-template-columns:32% 1fr}.career .row{grid-template-columns:24% 1fr}.career p{margin-top:6px}.career .row:first-child{padding-top:0;border:0}.career strong{font-size:23px}footer{background:#0e2848;color:white}footer .wrap{padding:68px 0;flex-wrap:wrap;gap:22px}footer p{color:#c1d4eb;margin-top:12px}footer a:hover{color:#bddaff}footer .textlink{font-size:21px}#free{transform-origin:276px 164px;transition:transform .45s}.ap #free{transform:rotate(180deg)}
+@media(max-width:1000px){.wrap{width:90%}.hero .wrap{grid-template-columns:49% 51%}.actions{gap:17px}.primary{padding:13px 16px}.grid{gap:18px}.career{display:block}.career h2{margin-bottom:40px}.switch{gap:6px}.switch button{padding:6px 10px}}
+@media(max-width:800px){header .wrap{height:65px}.wrap{width:88%}#menu{display:block;font-weight:500}nav{display:none;position:absolute;top:100%;left:0;width:100%;background:white;padding:24px;box-shadow:0 12px 15px #14305212}nav.open{display:flex;flex-direction:column;gap:20px}.hero .wrap{display:block;padding:50px 0 35px}.bio{margin:18px 0 25px;font-size:17px}.eyebrow{font-size:12px;letter-spacing:1.25px}.role{max-width:420px;text-wrap:balance}h1{font-size:clamp(56px,15vw,85px);margin:18px 0 12px}.actions{font-size:14px;gap:22px}figure{max-width:500px;margin:15px auto 0}#mtj{width:111%;margin-left:-5%}#mtj text{font-size:21px}.stats .wrap{grid-template-columns:1fr 1fr;row-gap:26px;padding:27px 0}.stat:nth-child(3){border:0}.stat{font-size:14px}.stat b{font-size:36px}.grid{grid-template-columns:1fr;gap:40px}.grid svg{max-height:230px}.row,.career .row{grid-template-columns:1fr;gap:8px}.row span:last-child{text-align:left}.row strong{font-size:18px}section:not(.hero){padding:60px 0}.title{margin-bottom:26px}.switch{flex-wrap:wrap}.switch button{padding-inline:10px}.switch #result{min-width:0;text-align:center}.caption{font-size:13px}footer .wrap{display:grid;padding:48px 0}}
+@media(max-width:410px){.switch{flex-direction:column}.actions{gap:16px;flex-wrap:wrap}.primary{padding:13px}.brand{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#free{transition:none}}
+h1{margin-top:14px}.role{font-size:21px;line-height:1.4}.devices,.filters{display:flex;justify-content:center;gap:22px}.devices button,.filters button{border-bottom:2px solid transparent;padding:8px 4px;color:#435a73;font-weight:600}.devices button[aria-pressed=true],.filters button[aria-pressed=true]{border-color:#1258c8;color:#1258c8}.devices{position:relative;z-index:1}.caption{font-size:15px;color:#324d6d}.hero .wrap{padding:36px 0 46px}#mtj{width:99%;margin:0 auto}#result{min-width:0}.switch{flex-wrap:wrap}.switch button{padding-inline:10px}#integration{background:linear-gradient(120deg,#102741,#123c69);color:#fff}#integration .eyebrow{color:#a7ceff}#integration h2,#insights h2{margin:20px 0}#integration p{color:#d6e4f4}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;margin:54px 0 40px}.steps h3{font-size:25px;margin:22px 0 12px}.steps>div{border-top:1px solid #6692bd;position:relative}.steps>div:before{content:"";width:9px;height:9px;position:absolute;top:-5px;background:#a7d5ff;border-radius:50%}.milestone{display:flex;align-items:center;gap:28px;border-top:1px solid #6686a7;padding-top:28px}.milestone b{font:44px Georgia;color:#aed5ff}.milestone p{max-width:810px;font-size:18px}.filters{justify-content:flex-start;flex-wrap:wrap;font-size:15px;margin:-14px 0 20px}.grid article{display:flex;flex-direction:column;align-items:start}.grid a{margin-top:auto}#insights{display:grid;grid-template-columns:37% 1fr;gap:6%;border-bottom:1px solid var(--line)}details{border-top:1px solid var(--line);padding:21px 0}summary{cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:19px;letter-spacing:-.35px}summary::-webkit-details-marker{display:none}summary:after{content:"+";font:24px Arial;color:#1655b5}details[open] summary:after{content:"−"}details p{margin:14px 0}details a{font-size:15px;color:#18509a}summary:hover{color:var(--blue)}.interest{margin-top:44px;padding:22px 0;border-block:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 29px;align-items:center}.interest span{color:#45617b}
+@media(max-width:1000px){.steps{grid-template-columns:repeat(3,1fr);row-gap:35px}.devices{gap:12px}.switch{flex-direction:column}.eyebrow{letter-spacing:1px}nav{gap:18px}}
+@media(max-width:800px){.hero .wrap{padding:36px 0}.hero figure{margin-top:24px}.role{font-size:18px}.bio{font-size:16px;line-height:1.55}.devices{justify-content:space-evenly;gap:0;font-size:15px}#mtj{width:108%;margin-left:-4%}#mtj text{font-size:22px}.caption{font-size:14px}.steps{grid-template-columns:1fr;gap:0;margin:32px 0}.steps>div{border:0;border-left:1px solid #6692bd;padding:0 0 22px 20px}.steps>div:before{left:-5px;top:8px}.steps h3{margin:0 0 8px}.milestone,#insights{display:block}.milestone p{margin-top:16px;font-size:16px}#insights>div:first-child{margin-bottom:32px}.filters{gap:5px 14px}.eyebrow{font-size:11px;letter-spacing:.8px}.eyebrow:before{width:20px}.grid article{display:block}.title{gap:16px}.interest{display:grid}}
+ .grid{row-gap:50px}.devices{gap:clamp(7px,1vw,19px);flex-wrap:wrap}.devices button{font-size:15px}.devices button:nth-child(6){position:relative}.devices button:nth-child(6):before{content:"";position:absolute;left:-.55vw;top:12px;height:14px;border-left:1px solid #a4b4c8}
+@media(max-width:1100px){.devices{max-width:314px;margin:auto;gap:2px 16px;justify-content:center}.devices button{padding:6px 5px}.devices button:nth-child(6):before{display:none}}
+@media(max-width:380px){.devices{gap:3px 10px}.devices button{font-size:14px}}
+.devices i{display:none}
+@media(max-width:1100px){.devices i{display:block;flex-basis:100%;height:0}.devices{max-width:100%;gap:0 10px}.devices button{padding:7px 3px}}
+@media(max-width:360px){.devices{gap:0 4px}}
+.interests{border-top:1px solid var(--line);margin-top:58px;padding-top:36px}.interests>div{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:25px}.interests b{color:#164d90}.interests p{margin-top:8px}.devices button{white-space:nowrap}.devices{gap:0 10px}.devices i{display:block;flex-basis:100%}.devices button:nth-child(6):before{display:none}.switch{min-height:44px}.grid{row-gap:46px}
+@media(max-width:800px){.interests>div{grid-template-columns:1fr;gap:22px}.devices{gap:0 6px}.devices button{padding-inline:4px}}
+@media(min-width:1380px){.devices i{display:none}.devices button:nth-child(6):before{display:block}}
+</style></head>
+<body id="top"><header><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#11386d" d="M0 27 20 17 40 27 20 38Z"/><path fill="#3376cd" stroke="white" stroke-width="2" d="M0 20 20 10 40 20 20 31Z"/><path fill="#16509d" stroke="white" stroke-width="2" d="M0 12 20 2 40 12 20 23Z"/></svg>Kilho Lee</a><button id="menu" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav"><a href="#research">Research</a><a href="#work">Publications</a><a href="#patents">Patents</a><a href="#insights">Insights</a><a href="#career">Career</a><a href="#contact">Contact</a></nav></div></header>
+<main><section class="hero"><div class="wrap"><div><div class="eyebrow">Emerging Memory &amp; Advanced Devices</div>
+
+<!-- PROFILE | 이름, 직책, 소개 -->
+<h1>Kilho Lee <small>Ph.D.</small></h1>
+<div class="role">Manager, Device Integration<br>NY CREATES · Albany, NY</div>
+<p class="bio">I develop emerging memory devices and explore 3D DRAM, ferroelectric NAND and logic transistors with atomically thin channels. At Samsung, I led the development of 28 nm embedded STT-MRAM from research to mass production.</p>
+<div class="actions"><a class="primary" href="#research">Explore research</a><a class="textlink" href="#work">View publications</a></div></div>
+<figure><div class="devices" role="group" aria-label="Device technology"><button aria-pressed="true">MRAM</button><button aria-pressed="false">FeFET</button><button aria-pressed="false">RRAM</button><button aria-pressed="false">PCM</button><i aria-hidden="true"></i><button aria-pressed="false">3D DRAM</button><button aria-pressed="false">FE-NAND</button><button aria-pressed="false">2D Logic</button></div>
+<svg id="mtj" viewBox="0 0 660 462" role="img"></svg>
+<figcaption><div class="caption" id="model"></div><div class="switch"><div class="toggle" id="states" role="group" aria-label="Device state"><button></button><button></button></div><span id="result" aria-live="polite"></span></div></figcaption></figure></div></section>
+
+<!-- STATS | 연구 실적 수치 -->
+<div class="stats"><div class="wrap"><div class="stat"><b>20+</b>Years in R&amp;D</div><div class="stat"><b>36</b>Publications</div><div class="stat"><b>4,400+</b>Research citations</div><div class="stat"><b>50</b>U.S. patents granted</div></div></div>
+<section id="research" class="wrap"><div class="title"><h2>Research areas</h2></div><div class="grid" id="topics"></div><aside class="interests"><h3>Current research interests</h3><div>
+<div><b>Selector-only memory (SOM)</b><p>How do switching thresholds drift after a write, and how much read margin remains in a cross-point array?</p></div>
+<div><b>Oxide-channel gain cells</b><p>Can low-leakage IGZO transistors extend retention in capacitorless DRAM built above logic?</p></div>
+<div><b>Monolithic 3D integration</b><p>How can we build memory above CMOS while preserving the performance of the transistors underneath?</p></div>
+</div></aside></section>
+<section id="integration"><div class="wrap"><div class="eyebrow">Technology development</div><h2>From materials to manufacturing</h2>
+<div class="steps"><div><h3>Materials</h3><p>Identify which film properties and interfaces control the stored state.</p></div><div><h3>Device physics</h3><p>Connect switching behavior to a measurable read signal.</p></div><div><h3>Integration</h3><p>Preserve that signal through patterning and the CMOS thermal cycle.</p></div><div><h3>Qualification</h3><p>Test retention, endurance and variability across arrays.</p></div><div><h3>Production</h3><p>Trace yield loss to process steps and verify fixes across lots.</p></div></div>
+<div class="milestone"><b>2019</b><p>At Samsung, my team brought embedded STT-MRAM into production on a 28 nm FD-SOI platform. I later led qualification work on subsequent MRAM platforms.</p></div></div></section>
+<section id="work"><div class="wrap"><div class="title"><h2>Selected work</h2><div class="toggle"><button aria-pressed="true" id="papers">Publications</button><button aria-pressed="false" id="patents">Patents</button></div></div><div class="filters" id="filters" aria-label="Research topics" role="group"></div><div id="list"></div></div></section>
+
+<!-- INSIGHTS | 기술 해설 -->
+<section id="insights" class="wrap"><div><div class="eyebrow">Device physics</div><h2>Research insights</h2><p>Questions that connect device behavior to array design.</p></div><div>
+<details open><summary>MRAM · How does a cell become an array?</summary><p>An isolated magnetic tunnel junction can show a large resistance contrast. A read circuit also sees access transistor resistance and wiring. These reduce the current difference between parallel and antiparallel states.</p><p>One practical test is to compare read currents at near and far cells under the same bias, then repeat across temperature and process corners.</p><a class="textlink" href="#work" data-index="0">Related MRAM publications</a></details>
+<details><summary>FeFET · What makes a memory window usable?</summary><p>A ferroelectric gate shifts the transistor threshold voltage. At a fixed read voltage, one state should conduct more strongly than the other. Across an array, the tails of the two threshold distributions determine which cells are hardest to distinguish.</p><p>To judge the read margin, compare both distributions after cycling and retention stress at the intended operating temperature.</p><a class="textlink" href="https://doi.org/10.1002/admi.202600003" target="_blank" rel="noopener">Review of ferroelectric device stacks</a></details>
+<details><summary>RRAM · Why does the filament gap matter?</summary><p>In a filamentary oxide device, a narrow interruption in a conductive path can raise the resistance sharply. Where that gap opens and how it closes can change from one switching cycle to the next.</p><p>Tracking repeated cycles on the same cell helps separate switching variability from permanent differences between cells.</p></details>
+<details><summary>PCM · How does a thermal pulse store a bit?</summary><p>A short RESET pulse melts a small region above the heater. Rapid cooling traps it in an amorphous state that restricts current. A longer SET pulse allows the material to crystallize and restores a lower-resistance path.</p><p>For an array, the useful quantity is the separation between resistance distributions after storage. Drift in the amorphous state matters especially when several levels share the same cell.</p><a class="textlink" href="https://doi.org/10.1088/1361-6463/ab7794" target="_blank" rel="noopener">Phase-change device physics</a></details>
+<details><summary>3D DRAM · What limits the number of tiers?</summary><p>Stacking cells adds capacity within the same footprint. In a vertical bit-line design, each additional tier can also add capacitance. When a selected cell shares its charge with that line, a larger capacitance reduces the voltage change at the sense amplifier.</p><p>The design question is how many tiers can share a line while leaving enough signal to read the weakest cell.</p><a class="textlink" target="_blank" rel="noopener" href="https://www.nature.com/articles/s44287-026-00347-x">Review of cell-stacked 3D DRAM</a></details>
+<details><summary>Ferroelectric NAND · How can a read disturb adjacent cells?</summary><p>To read one cell in a NAND string, the other cells need to conduct. Their pass voltage must be high enough to carry current, yet repeated pulses can perturb the ferroelectric polarization. The useful bias range depends on how the threshold distributions evolve with repeated reads.</p><a class="textlink" target="_blank" rel="noopener" href="https://doi.org/10.1557/s43577-025-00991-y">Ferroelectric NAND scaling and reliability</a></details>
+<details><summary>2D channel logic · Why do contacts matter at short gate lengths?</summary><p>An atomically thin channel gives the gate strong electrostatic control. As the channel gets shorter, the resistance at the source and drain can account for more of the total voltage drop. Measuring devices with several channel lengths helps distinguish contact losses from channel resistance.</p></details>
+</div></section><section class="wrap career" id="career"><h2>Career &amp;<br> education</h2><div id="history"></div></section></main>
+
+<!-- CONTACT | 이메일 두 곳 수정 -->
+<footer id="contact"><div class="wrap"><div><h2>Get in touch</h2><p>Research collaborations, technical discussions and speaking invitations</p></div><a class="textlink" href="mailto:lee.kilho@gmail.com">lee.kilho@gmail.com</a><a href="#top">Back to top</a></div></footer>
+<script>
+const $=id=>document.getElementById(id)
+const palettes=[
+['#253955','#9aaac0','#fafcff','#7d93ac','#e9f1ff','#405671','#233952'],
+['#052464','#125ac9','#88d7ff','#357ded','#094391','#0b2c68','#04143a'],
+['#985427','#efb16a','#fff2c7','#d38844','#ffcf89','#b26629','#823706'],
+['#081931','#295075','#90b4db','#315a87','#1c3559','#112036','#051b38']]
+const defs='<defs>'+palettes.map((p,i)=>['side','face'].map((type,k)=>'<linearGradient id="'+type+i+'" x2="'+(k?'.35':'1')+'" y2="'+k+'">'+(k?[p[5],p[1],p[2],p[4]]:p).map((c,j,s)=>'<stop offset="'+j/(s.length-1)+'" stop-color="'+c+'"/>').join('')+'</linearGradient>').join('')).join('')+
+'<radialGradient id="glow"><stop stop-color="#254069" stop-opacity=".36"/><stop offset="1" stop-color="#294479" stop-opacity="0"/></radialGradient><pattern id="etch" width="5" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(24)"><path d="M0 0H5" stroke="#fff" opacity=".23"/></pattern></defs>'
+function disk(y,r,h,i,x=276){
+let b=r*.305
+return '<g transform="translate('+x+' '+y+')"><path fill="url(#side'+i+')" d="M-'+r+' 0v'+h+'a'+r+' '+b+' 0 0 0 '+2*r+' 0v-'+h+'Z"/><ellipse rx="'+r+'" ry="'+b+'" fill="url(#face'+i+')" stroke="#fff" stroke-width="1"/><ellipse rx="'+(r-2)+'" ry="'+(b-1)+'" fill="url(#etch)"/>'+[0.22,0.5,.83].map(n=>'<path d="M-'+r+' '+h*n+'a'+r+' '+b+' 0 0 0 '+2*r+' 0" stroke="#fff" opacity=".21" fill="none" stroke-width=".6"/>').join('')+'</g>'
+}
+function arrow(y,id){return '<g id="'+id+'"><path transform="translate(276 '+y+')" d="M0 -22L14 -4H5V22H-5V-4H-14Z" fill="white" stroke="#234a89" stroke-width="2" stroke-linejoin="round"/></g>'}
+const magnetic=defs+'<ellipse cx="276" cy="409" rx="230" ry="51" fill="url(#glow)"/><g stroke="#899fba" fill="none" stroke-dasharray="4 6"><path d="M117 67V363 M435 67V363 M276 14V426"/><ellipse cx="276" cy="384" rx="217" ry="65"/></g>'+
+disk(363,159,18,0)+disk(353,159,9,3)+disk(336,147,9,0)+disk(295,159,25,3)+arrow(311,'ref')+disk(229,159,10,2)+disk(155,159,24,1)+arrow(164,'free')+disk(71,159,14,0)+
+[[175,136,'Free layer'],[237,222,'MgO barrier'],[316,310,'Reference layer']].map(([y,b,label])=>'<path d="M418 '+y+'L462 '+b+'H490" stroke="#526c8d" fill="none"/><circle cx="418" cy="'+y+'" r="4" fill="#123965" stroke="white"/><text x="500" y="'+(b+6)+'" font-size="18" fill="#243d5a">'+label+'</text>').join('')
+function slab(x,y,w,d,h,i){
+let a=w*.38,b=d*.38
+return '<g transform="translate('+x+' '+y+')"><path fill="url(#face'+i+')" d="M0 0l'+w+' '+a+' '+d+' -'+b+' -'+w+' -'+a+'Z"/><path fill="url(#side'+i+')" d="M0 0l'+w+' '+a+'v'+h+'l-'+w+' -'+a+'Z"/><path fill="'+palettes[i][5]+'" d="M'+w+' '+a+'l'+d+' -'+b+'v'+h+'l-'+d+' '+b+'Z"/></g>'
+}
+const seq=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
+const tabs=[...document.querySelectorAll('.devices button')],states=[...document.querySelectorAll('#states button')]
+const deviceData=[
+['Magnetic tunnel junction',['Parallel','Antiparallel' ],
+['Low resistance','High resistance']],
+['Ferroelectric field-effect transistor · n-channel',['Polarization ↓','Polarization ↑' ],
+['Low threshold','High threshold']],
+['Filamentary oxide memory',['Set','Reset' ],
+['Low resistance','High resistance']],
+['Phase-change memory · Mushroom cell',['SET','RESET' ],
+['Crystalline · Low R','Amorphous plug · High R']],
+['3D DRAM · Stacked 1T1C cells',['Bottom tier','Top tier' ],
+['Tier 1 selected','Tier 4 selected']],
+['Ferroelectric NAND · Vertical string',['Inward','Outward' ],
+['Polarization toward channel','Polarization away from channel']],
+['2D channel logic · Monolayer MoS₂',['On','Off' ],
+['Conducting channel','Depleted channel']]]
+const label=(x,y,end,name)=>`<path d="M${x} ${y} L470 ${end}H489" stroke="#46607e" fill="none"/><circle cx="${x}" cy="${y}" r="4" fill="#163d70" stroke="white"/><text x="497" y="${end+6}" font-size="18" fill="#1a3859">${name}</text>`
+const shadow='<ellipse cx="274" cy="383" rx="232" ry="61" fill="url(#glow)"/>'
+function fet(high){
+return shadow+slab(49,266,300,150,57,3)+slab(49,250,300,150,16,high?0:2)+
+slab(49,217,62,150,49,0)+slab(287,307.44,62,150,49,0)+
+slab(111,247,176,150,26.56,0)+slab(111,166,176,150,76,1)+
+seq(7,i=>`<path d="M0 -21L11 -6H4V21H-4V-6H-11Z" fill="#fff" transform="translate(${127+24*i} ${210+9.12*i}) rotate(${high?0:180})"/>`)+
+slab(111,111,176,150,38,0)+
+'<g fill="#162e4e" style="font:600 19px Arial"><text x="70" y="258" fill="white">S</text><text x="315" y="350" fill="white">D</text></g>'+
+label(377,138,95,'Gate')+label(372,224,187,'Ferroelectric')+'<path d="M232 327V405H149" stroke="#7289a5" fill="none"/><circle cx="232" cy="327" r="4" fill="#17365a" stroke="white"/><text x="138" y="412" text-anchor="end" font-size="18" fill="#193957">Channel</text>'+
+'<path d="M232 327l0 0" stroke="#517290" stroke-dasharray="2 4"/>'
+}
+function oxide(high){
+return shadow+disk(321,165,33,3)+disk(309,165,13,0)+
+'<path d="M111 144V307a165 50 0 0 0 330 0V144Z" fill="url(#side1)" opacity=".22"/>'+
+seq(12,i=>seq(16,j=>`<circle cx="${126+j*20}" cy="${164+i*13+Math.cos(j)*5}" r="3" fill="#2f649e" opacity=".32"/>`))+
+seq(13,i=>high&&i>2&&i<6?'':seq(i<4?3:i<9?2:4,j=>`<circle cx="${276+(j-(i<4?1:i<9?.5:1.5))*12+7*Math.sin(i)}" cy="${158+i*14}" r="8.6" fill="url(#face2)" stroke="#a56724"/>`))+
+disk(95,165,23,0)+label(420,121,99,'Electrode')+label(410,251,253,'Oxide')+label(281,215,183,high?'Gap':'Filament')
+}
+function pcm(reset){
+const atoms=seq(9,j=>seq(19,i=>{
+let x=107+i*17,y=147+j*15,glass=reset&&Math.hypot(x-260,(280-y)*1.2)<93
+if(glass){x+=5*Math.sin(i*8+j*55);y+=5*Math.cos(j*12+i*4)}
+return `<circle cx="${x}" cy="${y}" r="4.3" fill="${glass?'#ffe3a1':'#badcff'}"/>`
+}))
+return shadow+disk(348,178,29,3,260)+
+'<rect x="82" y="276" width="356" height="75" fill="#d6e3f3"/><rect x="228" y="276" width="64" height="76" fill="url(#side2)"/><rect x="82" y="120" width="356" height="157" fill="url(#side1)"/><rect x="82" y="120" width="356" height="157" fill="#062f70" opacity=".52"/>'+
+(reset?'<path d="M165 277a95 82 0 0 1 190 0Z" fill="#99512a"/>':'')+atoms+disk(78,178,40,0,260)+label(420,110,82,'Top contact')+label(325,244,203,reset?'Amorphous':'Crystalline')+label(270,319,319,'Heater')
+}
+const block=(x,y,w,h,i,r=3)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="url(#side${i})" stroke="#244973" stroke-opacity=".28"/>`
+const callout=(x,y,to,name)=>`<path d="M${x} ${y} L459 ${to}H476" stroke="#45648b" stroke-width="1.4" fill="none"/><circle cx="${x}" cy="${y}" r="4" fill="#14365c" stroke="white"/><text x="483" y="${to+6}" font-size="19" fill="#203e63">${name}</text>`
+function dram(top){
+let a=shadow+block(78,53,37,332,2,7)+disk(54,18,5,2,96)
+for(let j=0;j<4;j++){
+let y=82+j*86,sel=top?j===0:j===3
+a+=`<g opacity="${sel?1:.46}">`+block(114,y-7,160,14,3)+block(153,y-24,74,48,sel?1:0,6)+block(246,y-28,177,56,3,9)+block(246,y-21,168,42,0,6)+block(244,y-14,162,28,sel?2:1,5)+
+seq(6,k=>`<path d="M${264+k*25} ${y}h10m-5 -5v10" stroke="#fff" stroke-width="2"/>`)+'</g>'
+}
+const y=top?82:340
+return a+'<g class="guides">'+callout(96,377,408,'Vertical bit line')+callout(192,y-18,y-34,'Access gate')+callout(386,y+6,y+23,'Capacitor')+'</g>'
+}
+function nand(reverse){
+let a=shadow+block(233,35,59,356,3)+block(205,47,28,328,2)+block(292,47,28,328,2)
+for(let i=0;i<5;i++){
+let y=81+65*i
+a+=block(92,y-22,113,44,i===2?1:0)+block(320,y-22,113,44,i===2?1:0)
+}
+for(let x of [219,306])a+=seq(3,i=>`<path transform="translate(${x} ${193+i*18}) scale(${(x===219?1:-1)*(reverse?-1:1)} 1)" d="M-11 -2H1V-7L11 0 1 7V2H-11Z" fill="#102844"/>`)
+return a+'<g class="guides">'+callout(265,41,36,'Channel')+callout(305,113,112,'Ferroelectric')+callout(390,211,211,'Selected WL')+callout(390,341,341,'Pass WL')+'</g>'
+}
+function logic(off){
+let a=shadow+block(63,315,371,55,3)+block(63,269,371,46,0)+block(148,180,200,38,0)+block(148,104,200,76,1)+block(63,152,76,66,2)+block(357,152,77,66,2)
+a+=seq(3,j=>seq(23,i=>`<circle cx="${72+16*i+(j===1?7:0)}" cy="${227+j*16}" r="${j===1?8:6}" fill="url(#face${j===1?3:2})" stroke="#395e86" stroke-width=".5"/>`))
+if(!off)a+=seq(10,i=>`<circle cx="${91+i*35}" cy="243" r="4.7" fill="#53e9ff" stroke="#1654ae"/>`)
+return a+'<g class="guides">'+callout(324,123,85,'Top gate')+callout(400,183,152,'Contact')+callout(404,244,244,'MoS₂ channel')+callout(402,292,319,'Dielectric')+'</g>'
+}
+let active=0
+function draw(index,state=0){
+active=index
+const [name,options,outputs]=deviceData[index]
+tabs.forEach((b,i)=>b.setAttribute('aria-pressed',i===index))
+states.forEach((b,i)=>{b.textContent=options[i];b.setAttribute('aria-pressed',i===state)})
+$('mtj').innerHTML=index===0?magnetic:defs+[null,fet,oxide,pcm,dram,nand,logic][index](state)
+$('mtj').classList.toggle('ap',index===0&&state===1)
+$('model').textContent=name
+$('result').textContent=outputs[state]
+$('mtj').setAttribute('aria-label',name+' schematic. '+options[state]+', '+outputs[state])
+$('states').setAttribute('aria-label',['Magnetic alignment','Polarization direction','Programming state','Phase state','Selected tier','Polarization direction','Gate state'][index])
+}
+tabs.forEach((b,i)=>b.onclick=()=>draw(i))
+states.forEach((b,i)=>b.onclick=()=>draw(active,i))
+draw(0)
+let art=[slab(70,129,110,110,12,0)+seq(3,i=>seq(3,j=>{let x=180+33*(j-i),y=120+12.54*(i+j-2);return disk(y,18,7,3,x)+disk(y-10,18,4,2,x)+disk(y-25,18,9,1,x)+disk(y-40,18,8,0,x)})),
+slab(70,127,124,96,12,3)+slab(70,95,124,96,32,1)+seq(6,i=>'<text x="'+(78+i*20)+'" y="'+(119+i*7.6)+'" fill="white" font-size="21">'+(i<3?'↑':'↓')+'</text>')+slab(70,81,124,96,14,2)+slab(70,67,124,96,14,0),
+seq(6,i=>slab(68+6*i,143-17*i,121-6*i,103,8,i%2?1:0))+seq(3,i=>seq(3,j=>disk(51+11*(i+j-2),11,9,2,195+(j-i)*29)))]
+const mini=(model)=>'<g transform="translate(56 2) scale(.46)">'+model.replace(/<text[^>]*>.*?<\/text>/g,'')+'</g>'
+const thumb=f=>mini(f(0).split('<g class="guides">')[0])
+art=[art[0],art[1],mini(pcm(1).split('<path d="M420')[0]),thumb(dram),thumb(nand),thumb(logic)]
+
+// RESEARCH | 연구 분야
+const topics=[
+['Magnetic memory','I led embedded STT-MRAM development at Samsung, bringing magnetic tunnel junctions into a 28 nm FD-SOI process and through product qualification.','MRAM papers','0'],
+['Ferroelectric devices','My work on ferroelectric and multiferroic thin films explores how electric fields move domain walls and switch polarization.','Ferroelectric papers','1'],
+['Phase-change & resistive memory','PCM and RRAM both encode information in resistance. In PCM the active region changes phase. In filamentary RRAM a conductive path forms or breaks.','Compare switching mechanisms','compare'],
+['3D DRAM','I explore how to stack memory cells above one another while keeping enough read margin on a shared vertical bit line.','Related DRAM patents','dram'],
+['Ferroelectric NAND','My focus is how polarization switching can be integrated into a vertical NAND string. One challenge is reading a selected cell without disturbing its neighbors.','Earlier work on 3D NAND','2'],
+['2D channel logic','I explore atomically thin channels for scaled transistors, with an emphasis on contact resistance, gate dielectrics and integration with CMOS.','Related logic patents','logic']]
+$('topics').innerHTML=topics.map(([name,copy,topic,key],i)=>'<article><svg viewBox="0 0 360 210" aria-hidden="true"><ellipse cx="180" cy="150" rx="135" ry="55" fill="url(#glow)"/>'+art[i]+'</svg><h3>'+name+'</h3><p>'+copy+'</p><a class="textlink" href="'+(key==='compare'?'#insights':'#work')+'" data-index="'+key+'">'+topic+'</a></article>').join('')
+
+// PAPERS | 논문 순서: 연도, 제목, 학술지, 분야 번호 (0 MRAM, 1 Ferroelectrics, 2 3D NAND)
+const papers=[
+[2025,'Strategic Material Design for Highly Reliable QLC 3D V-NAND Using Bypass Resistive Random Access Memory','ACS Applied Materials & Interfaces',2],
+[2022,'A Crossbar Array of Magnetoresistive Memory Devices for In-Memory Computing','Nature',0],
+[2021,'28nm CIS-Compatible Embedded STT-MRAM for Frame Buffer Memory','IEEE IEDM',0],
+[2019,'1Gbit High Density Embedded STT-MRAM in 28nm FDSOI Technology','IEEE IEDM',0],
+[2006,'Electrical Control of Antiferromagnetic Domains in Multiferroic BiFeO₃ Films at Room Temperature','Nature Materials',1],
+[2006,'Ferroelastic Domain Structure and Switching in Epitaxial Ferroelectric Thin Films','Annual Review of Materials Research',1]]
+
+// PATENTS | 특허 추가 시 patentsByField에도 같은 순서로 번호 추가 (1 MRAM, 2 NAND, 3 DRAM, 4 Logic)
+const patents=[['12213322','3D MRAM architecture' ],
+['11361798','NAND flash and hybrid memory architecture' ],
+['11532782','SOT-MRAM device integration' ],
+['9595561','DRAM-compatible memory cell and bit-line integration' ],
+['9356071','Advanced patterning and logic integration']]
+const categories=[['All','MRAM','Ferroelectrics','3D NAND' ],
+['All','MRAM','NAND','DRAM','Logic']]
+const patentsByField=[1,2,1,3,4]
+function show(patent=false,filter=0){
+const labels=categories[+patent]
+$('papers').setAttribute('aria-pressed',!patent)
+$('patents').setAttribute('aria-pressed',patent)
+$('filters').innerHTML=labels.map((t,i)=>'<button aria-pressed="'+(i===filter)+'">'+t+'</button>').join('')
+Array.from($('filters').children).forEach((b,i)=>b.onclick=()=>{show(patent,i);$('filters').children[i].focus({preventScroll:true})})
+$('list').innerHTML=(patent?patents:papers).filter((r,i)=>!filter||(patent?patentsByField[i]:r[3]+1)===filter).map(([year,name,source])=>'<a class="row" target="_blank" rel="noopener" href="'+(patent?'https://patents.google.com/?q=US'+year:'https://scholar.google.com/scholar?q='+encodeURIComponent(name+' Kilho Lee'))+'"><span class="meta">'+(patent?'US ':'')+year+'</span><strong>'+name+'</strong><span>'+(source||'Google Patents')+'</span></a>').join('')
+}
+$('papers').onclick=()=>show()
+$('patents').onclick=()=>show(true)
+document.querySelectorAll('[data-index]').forEach(a=>a.onclick=()=>{
+const key=a.dataset.index
+if(key==='compare'){document.querySelectorAll('details').forEach((d,i)=>d.open=i>=2&&i<=3);return}
+if(key==='dram'||key==='logic')show(true,key==='dram'?3:4)
+else show(false,+key+1)
+})
+document.querySelectorAll('nav a,.actions a').forEach(a=>a.onclick=()=>{if(['#work','#patents'].includes(a.hash))show(a.hash==='#patents');menuState(false)})
+show(location.hash==='#patents')
+function menuState(open){$('nav').classList.toggle('open',open);$('menu').setAttribute('aria-expanded',open);$('menu').textContent=open?'Close':'Menu'}
+$('menu').onclick=()=>menuState(!$('nav').classList.contains('open'))
+document.onkeydown=e=>{if(e.key==='Escape')menuState(false)}
+
+// CAREER | 경력 및 학력
+$('history').innerHTML=[['2025 – Present','NY CREATES','Manager, Device Integration · Albany, New York' ],
+['2007 – 2025','Samsung Electronics','Staff Researcher, Principal Researcher and Project Leader, Semiconductor R&D Center' ],
+['2015 – 2016','Stanford University','Visiting Scholar · 3D integration of memory and logic' ],
+['2005 – 2007','UC Berkeley','Postdoctoral Researcher · Multiferroic materials' ],
+['1999 – 2005','POSTECH','B.S. (1999), M.S. (2001) and Ph.D. (2005) in Materials Science and Engineering']].map(([y,n,d])=>'<div class="row"><span class="meta">'+y+'</span><div><strong>'+n+'</strong><p>'+d+'</p></div></div>').join('')
+
+</script></body></html>
